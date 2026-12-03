@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+*password*
+*token*
+
+# Raw datasets
+speech_commands_v0.02/
+data/raw/
+data/background_noise/
+*.tar
+*.tar.gz
+*.zip
+
+# Large audio arrays and extracted features
+X_*.npy
+X_*.npz
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+logs/
+
+# Gradio generated files
+.gradio/
+gradio_cached_examples/
+flagged/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/

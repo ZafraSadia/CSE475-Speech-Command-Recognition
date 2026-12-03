@@ -1,0 +1,16 @@
+{
+    "total_dataset_recordings": 38546,
+    "training_recordings": 30769,
+    "validation_recordings": 3703,
+    "testing_recordings": 4074,
+    "test_speakers": 239,
+    "trained_classifiers": 7,
+    "original_test_predictions": 28518,
+    "noisy_test_predictions": 285180,
+    "total_test_predictions": 313698,
+    "noise_conditions": 10,
+    "all_model_hashes_unchanged": true,
+    "speaker_overlap": false,
+    "selected_model_before_testing": "CNN_Augmented",
+    "experimental_integrity": "PASS"
+}

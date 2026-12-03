@@ -1,0 +1,12 @@
+{
+    "total_samples": 38546,
+    "number_of_classes": 10,
+    "mean_samples_per_class": 3854.6,
+    "median_samples_per_class": 3858.5,
+    "std_samples_per_class": 97.94692440296427,
+    "minimum_samples": 3723,
+    "maximum_samples": 4044,
+    "imbalance_ratio": 1.0862207896857372,
+    "majority_baseline_accuracy": 0.1049136097130701,
+    "unique_speakers": 2492
+}

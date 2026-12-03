@@ -1,0 +1,15 @@
+{
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pytorch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpu": "Tesla T4",
+    "random_seed": 42,
+    "augmentation_seed": 2026,
+    "training_precision": "float32",
+    "dataset": "Google Speech Commands v0.02",
+    "num_classes": 10,
+    "sample_rate": 16000,
+    "requirements_status": "Recorded from experimental environment"
+}

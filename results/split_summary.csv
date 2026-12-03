@@ -1,0 +1,4 @@
+split,samples,percentage
+train,30769,79.82
+validation,3703,9.61
+test,4074,10.57

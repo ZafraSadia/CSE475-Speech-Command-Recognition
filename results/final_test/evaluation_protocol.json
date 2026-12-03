@@ -1,0 +1,28 @@
+{
+    "selected_model_before_test": "CNN_Augmented",
+    "selection_metric": "validation_macro_f1",
+    "test_samples": 4074,
+    "test_speakers": 239,
+    "snr_levels_db": [
+        30,
+        20,
+        10,
+        5,
+        0
+    ],
+    "noise_sources": [
+        "dude_miaowing.wav",
+        "white_noise.wav"
+    ],
+    "noise_seed": 4752026,
+    "models": [
+        "Dummy",
+        "Logistic_Regression",
+        "Random_Forest",
+        "SVM_RBF",
+        "CNN",
+        "LSTM",
+        "CNN_Augmented"
+    ],
+    "test_time_training": false
+}

@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.627147766323024,
+    "balanced_accuracy": 0.6262625705951346,
+    "macro_precision": 0.628735156479203,
+    "macro_recall": 0.6262625705951346,
+    "macro_f1": 0.6266079080634496,
+    "weighted_f1": 0.6273499529660749,
+    "correct_predictions": 2555,
+    "incorrect_predictions": 1519,
+    "samples": 4074,
+    "model": "Logistic_Regression",
+    "condition": "original",
+    "inference_seconds": 0.6269871479998983,
+    "inference_ms_per_sample": 0.15389964359349492
+}

@@ -1,0 +1,4 @@
+split,recordings,waveform_length,classes,storage_mb,status
+train,30769,16000,10,1877.99,PASS
+validation,3703,16000,10,226.01,PASS
+test,4074,16000,10,248.66,PASS

@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.9732449680903289,
+    "balanced_accuracy": 0.9730804180071212,
+    "macro_precision": 0.9733695436462424,
+    "macro_recall": 0.9730804180071212,
+    "macro_f1": 0.9731367405952854,
+    "weighted_f1": 0.9732186559615232,
+    "correct_predictions": 3965,
+    "incorrect_predictions": 109,
+    "samples": 4074,
+    "model": "CNN_Augmented",
+    "condition": "original",
+    "inference_seconds": 0.5694170789993223,
+    "inference_ms_per_sample": 0.1397685515462254
+}

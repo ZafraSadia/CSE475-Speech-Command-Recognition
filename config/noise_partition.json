@@ -1,0 +1,14 @@
+{
+    "train": [
+        "doing_the_dishes.wav",
+        "exercise_bike.wav",
+        "pink_noise.wav"
+    ],
+    "validation": [
+        "running_tap.wav"
+    ],
+    "test": [
+        "dude_miaowing.wav",
+        "white_noise.wav"
+    ]
+}

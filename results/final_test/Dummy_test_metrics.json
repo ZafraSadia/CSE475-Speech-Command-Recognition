@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.10284732449680903,
+    "balanced_accuracy": 0.1,
+    "macro_precision": 0.010284732449680903,
+    "macro_recall": 0.1,
+    "macro_f1": 0.018651235254840866,
+    "weighted_f1": 0.01918229644520943,
+    "correct_predictions": 419,
+    "incorrect_predictions": 3655,
+    "samples": 4074,
+    "model": "Dummy",
+    "condition": "original",
+    "inference_seconds": 0.00284247299987328,
+    "inference_ms_per_sample": 0.000697710603798056
+}

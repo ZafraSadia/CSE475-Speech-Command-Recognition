@@ -1,0 +1,33 @@
+{
+    "model": "SpeechLSTM",
+    "input_shape": [
+        101,
+        40
+    ],
+    "input_size": 40,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "bidirectional": true,
+    "num_classes": 10,
+    "pooling": "temporal_mean_and_max",
+    "lstm_dropout": 0.25,
+    "classifier_dropout": 0.4,
+    "batch_size": 128,
+    "max_epochs": 40,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "loss": "CrossEntropyLoss",
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "early_stopping_patience": 8,
+    "selection_metric": "validation_macro_f1",
+    "normalization": "training_only_mfcc_standardization",
+    "augmentation": false,
+    "parameter_count": 636554,
+    "device": "cuda",
+    "precision": "float32",
+    "seed": 42
+}

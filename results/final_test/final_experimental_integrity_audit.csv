@@ -1,0 +1,25 @@
+check,status
+Frozen model: Dummy,PASS
+Frozen model: Logistic_Regression,PASS
+Frozen model: Random_Forest,PASS
+Frozen model: SVM_RBF,PASS
+Frozen model: CNN,PASS
+Frozen model: LSTM,PASS
+Frozen model: CNN_Augmented,PASS
+Original test predictions: Dummy,PASS
+Original test predictions: Logistic_Regression,PASS
+Original test predictions: Random_Forest,PASS
+Original test predictions: SVM_RBF,PASS
+Original test predictions: CNN,PASS
+Original test predictions: LSTM,PASS
+Original test predictions: CNN_Augmented,PASS
+Noisy condition: dude_miaowing_snr_30,PASS
+Noisy condition: dude_miaowing_snr_20,PASS
+Noisy condition: dude_miaowing_snr_10,PASS
+Noisy condition: dude_miaowing_snr_5,PASS
+Noisy condition: dude_miaowing_snr_0,PASS
+Noisy condition: white_noise_snr_30,PASS
+Noisy condition: white_noise_snr_20,PASS
+Noisy condition: white_noise_snr_10,PASS
+Noisy condition: white_noise_snr_5,PASS
+Noisy condition: white_noise_snr_0,PASS

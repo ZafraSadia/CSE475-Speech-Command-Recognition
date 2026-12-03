@@ -1,0 +1,7 @@
+split,filename,duration_seconds
+train,doing_the_dishes.wav,95.183125
+train,exercise_bike.wav,61.253875
+train,pink_noise.wav,60.0
+validation,running_tap.wav,61.1555
+test,dude_miaowing.wav,61.8056875
+test,white_noise.wav,60.0

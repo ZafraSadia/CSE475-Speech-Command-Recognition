@@ -1,0 +1,17 @@
+{
+    "model": "CNN_Augmented",
+    "train_accuracy": 0.9976274822061165,
+    "validation_accuracy": 0.9694842019983797,
+    "balanced_accuracy": 0.9696155797574428,
+    "macro_precision": 0.9695370089484354,
+    "macro_recall": 0.9696155797574428,
+    "macro_f1": 0.9694866253285316,
+    "weighted_f1": 0.9695011576087847,
+    "generalization_gap": 0.02814328020773682,
+    "training_seconds": 417.00020856400033,
+    "validation_inference_seconds": 0.45809789699978865,
+    "inference_ms_per_sample": 0.12370993707798775,
+    "best_epoch": 40,
+    "epochs_completed": 40,
+    "device": "cuda"
+}

@@ -1,0 +1,11 @@
+actual_command,predicted_command,confidence_pct,correct_classification,pipeline_consistency
+YES,YES,100.0,True,PASS
+NO,NO,100.0,True,PASS
+UP,UP,99.99778270721436,True,PASS
+DOWN,DOWN,100.0,True,PASS
+LEFT,LEFT,100.0,True,PASS
+RIGHT,RIGHT,100.0,True,PASS
+ON,ON,100.0,True,PASS
+OFF,OFF,100.0,True,PASS
+STOP,STOP,99.99984502792358,True,PASS
+GO,GO,99.99994039535522,True,PASS

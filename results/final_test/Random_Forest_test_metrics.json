@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.6332842415316642,
+    "balanced_accuracy": 0.6326362928460528,
+    "macro_precision": 0.6358984668156347,
+    "macro_recall": 0.6326362928460528,
+    "macro_f1": 0.6318058377332137,
+    "weighted_f1": 0.632042715459881,
+    "correct_predictions": 2580,
+    "incorrect_predictions": 1494,
+    "samples": 4074,
+    "model": "Random_Forest",
+    "condition": "original",
+    "inference_seconds": 0.37471367299986014,
+    "inference_ms_per_sample": 0.09197684658808546
+}

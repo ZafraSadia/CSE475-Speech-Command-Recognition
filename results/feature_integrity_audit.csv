@@ -1,0 +1,10 @@
+split,feature,shape,dtype,minimum,maximum,size_mib,status
+train,stat,"(30769, 280)",float32,-640.0,232.32337951660156,32.86,PASS
+train,mfcc,"(30769, 40, 101)",float32,-640.0,252.65939331054688,474.19,PASS
+train,logmel,"(30769, 64, 101)",float32,-80.0,0.0,758.71,PASS
+validation,stat,"(3703, 280)",float32,-640.0,213.8296661376953,3.96,PASS
+validation,mfcc,"(3703, 40, 101)",float32,-640.0,234.9416961669922,57.07,PASS
+validation,logmel,"(3703, 64, 101)",float32,-80.0,0.0,91.31,PASS
+test,stat,"(4074, 280)",float32,-640.0,215.5694580078125,4.35,PASS
+test,mfcc,"(4074, 40, 101)",float32,-640.0,236.32542419433594,62.79,PASS
+test,logmel,"(4074, 64, 101)",float32,-80.0,0.0,100.46,PASS

@@ -1,0 +1,50 @@
+{
+    "model": "SpeechCNN",
+    "input_shape": [
+        1,
+        64,
+        101
+    ],
+    "num_classes": 10,
+    "batch_size": 128,
+    "max_epochs": 40,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "CrossEntropyLoss",
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "early_stopping_patience": 8,
+    "selection_metric": "validation_macro_f1",
+    "normalization": "x / 40 + 1",
+    "augmentation": true,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "float32",
+    "parameter_count": 504522,
+    "experiment_name": "CNN_Augmented",
+    "augmentation_type": "snr_controlled_background_noise",
+    "augmentation_probability": 0.5,
+    "training_snr_min_db": 0.0,
+    "training_snr_max_db": 30.0,
+    "augmentation_seed": 2026,
+    "noise_sources": {
+        "train": [
+            "doing_the_dishes.wav",
+            "exercise_bike.wav",
+            "pink_noise.wav"
+        ],
+        "validation": [
+            "running_tap.wav"
+        ],
+        "test": [
+            "dude_miaowing.wav",
+            "white_noise.wav"
+        ]
+    },
+    "noise_variant_generation": "one_fixed_noisy_variant_per_training_recording",
+    "training_selection": "random_clean_or_noisy_each_epoch",
+    "validation_condition": "original_recordings",
+    "training_samples_per_epoch": 30769
+}

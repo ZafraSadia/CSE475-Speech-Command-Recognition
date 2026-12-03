@@ -1,0 +1,7 @@
+{
+    "condition": "dude_miaowing_snr_5",
+    "models": 7,
+    "samples_per_model": 4074,
+    "metrics_sha256": "4fab1056af2536d0dd688e38912abb439c031433a30e05872f63ec0b41e93ba0",
+    "predictions_sha256": "69a0d7935ee19c4e1cec22dcfc72709c85732bc515f75d7ece45596616a4b9e2"
+}

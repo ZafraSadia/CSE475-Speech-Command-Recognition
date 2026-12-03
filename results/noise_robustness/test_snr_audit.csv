@@ -1,0 +1,11 @@
+noise,target_snr,measured_snr,status
+dude_miaowing.wav,30,30.0,PASS
+dude_miaowing.wav,20,20.0,PASS
+dude_miaowing.wav,10,10.000000000000002,PASS
+dude_miaowing.wav,5,4.999999999999999,PASS
+dude_miaowing.wav,0,-9.643274665532871e-16,PASS
+white_noise.wav,30,30.0,PASS
+white_noise.wav,20,20.0,PASS
+white_noise.wav,10,10.000000000000002,PASS
+white_noise.wav,5,5.000000000000001,PASS
+white_noise.wav,0,0.0,PASS

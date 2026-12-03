@@ -1,0 +1,8 @@
+model,verified_predictions,status
+Augmented CNN,10,PASS
+Original CNN,10,PASS
+Bidirectional LSTM,10,PASS
+Support Vector Machine,10,PASS
+Random Forest,10,PASS
+Logistic Regression,10,PASS
+Dummy Classifier,10,PASS

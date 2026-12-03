@@ -1,0 +1,14 @@
+{
+    "model": "Logistic_Regression",
+    "train_accuracy": 0.6737625532191491,
+    "validation_accuracy": 0.6462327842290035,
+    "balanced_accuracy": 0.6472037027885036,
+    "macro_precision": 0.6479999629648578,
+    "macro_recall": 0.6472037027885036,
+    "macro_f1": 0.6457773269690227,
+    "weighted_f1": 0.6452697051126444,
+    "generalization_gap": 0.027529768990145587,
+    "training_seconds": 19.333946187000038,
+    "validation_inference_seconds": 0.034731043000192585,
+    "inference_ms_per_sample": 0.009379163651145715
+}

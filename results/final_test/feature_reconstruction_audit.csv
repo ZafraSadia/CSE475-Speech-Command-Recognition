@@ -1,0 +1,4 @@
+feature,maximum_absolute_error,mean_absolute_error,status
+stat,0.0001220703125,1.1646230859696516e-06,PASS
+mfcc,0.00018310546875,4.108819211978698e-06,PASS
+logmel,1.52587890625e-05,2.000831273107906e-06,PASS

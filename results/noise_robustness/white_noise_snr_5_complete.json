@@ -1,0 +1,7 @@
+{
+    "condition": "white_noise_snr_5",
+    "models": 7,
+    "samples_per_model": 4074,
+    "metrics_sha256": "0fea12a4747449959e945313c93fff96276a36c996c5da783fd92551e59ff1e5",
+    "predictions_sha256": "36233718be82e3f3b2af6464364c0fc75f0c665a399f78050283fef0e4817440"
+}

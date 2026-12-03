@@ -1,0 +1,8 @@
+{
+    "train_speakers": 2008,
+    "validation_speakers": 245,
+    "test_speakers": 239,
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0
+}

@@ -1,0 +1,41 @@
+{
+    "seed": 42,
+    "training_samples": 30769,
+    "validation_samples": 3703,
+    "input_features": 280,
+    "selection_metric": "validation_macro_f1",
+    "test_set_used_for_model_selection": false,
+    "logistic_regression": {
+        "candidate_C": [
+            0.1,
+            1.0,
+            10.0
+        ],
+        "selected_C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000,
+        "standardization": true
+    },
+    "svm": {
+        "candidate_C": [
+            1.0,
+            10.0
+        ],
+        "selected_C": 10.0,
+        "kernel": "rbf",
+        "gamma": "scale",
+        "standardization": true
+    },
+    "random_forest": {
+        "n_estimators": 200,
+        "candidate_max_depth": [
+            20,
+            null
+        ],
+        "selected_max_depth": 20,
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "oob_score": true,
+        "standardization": false
+    }
+}

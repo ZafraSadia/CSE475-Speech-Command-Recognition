@@ -1,0 +1,14 @@
+{
+    "model": "SVM_RBF",
+    "train_accuracy": 0.9995774968312262,
+    "validation_accuracy": 0.7421009991898461,
+    "balanced_accuracy": 0.7422278289015424,
+    "macro_precision": 0.7440021602382827,
+    "macro_recall": 0.7422278289015424,
+    "macro_f1": 0.7423051982655824,
+    "weighted_f1": 0.7423088067948769,
+    "generalization_gap": 0.25747649764138014,
+    "training_seconds": 240.16703276299995,
+    "validation_inference_seconds": 41.93884458599996,
+    "inference_ms_per_sample": 11.325639909802852
+}

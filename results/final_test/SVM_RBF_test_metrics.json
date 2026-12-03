@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.7248404516445753,
+    "balanced_accuracy": 0.7243693149375673,
+    "macro_precision": 0.730346656136992,
+    "macro_recall": 0.7243693149375673,
+    "macro_f1": 0.7261006406655672,
+    "weighted_f1": 0.7266576034067898,
+    "correct_predictions": 2953,
+    "incorrect_predictions": 1121,
+    "samples": 4074,
+    "model": "SVM_RBF",
+    "condition": "original",
+    "inference_seconds": 45.70942255799946,
+    "inference_ms_per_sample": 11.219789533136833
+}

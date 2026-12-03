@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.9513991163475699,
+    "balanced_accuracy": 0.951153708867815,
+    "macro_precision": 0.9515867070577946,
+    "macro_recall": 0.951153708867815,
+    "macro_f1": 0.9512582873374213,
+    "weighted_f1": 0.9513472764140385,
+    "correct_predictions": 3876,
+    "incorrect_predictions": 198,
+    "samples": 4074,
+    "model": "LSTM",
+    "condition": "original",
+    "inference_seconds": 2.6484325430001263,
+    "inference_ms_per_sample": 0.6500816256750432
+}

@@ -1,0 +1,5 @@
+model,file,size_mib,validation_accuracy,prediction_consistency,status
+Dummy,dummy_classifier.joblib,0.001,0.10721036997029436,PASS,PASS
+Logistic_Regression,logistic_regression.joblib,0.029,0.6462327842290035,PASS,PASS
+SVM_RBF,svm_rbf.joblib,56.593,0.7421009991898461,PASS,PASS
+Random_Forest,random_forest.joblib,58.875,0.6527140156629759,PASS,PASS

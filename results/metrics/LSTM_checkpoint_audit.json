@@ -1,0 +1,9 @@
+{
+    "model": "LSTM",
+    "checkpoint": "LSTM_best.pt",
+    "best_epoch": 36,
+    "parameter_count": 636554,
+    "checkpoint_size_mib": 2.4331464767456055,
+    "restored_validation_accuracy": 0.9546313799621928,
+    "prediction_consistency": "PASS"
+}

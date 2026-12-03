@@ -1,0 +1,11 @@
+command,sample_index,filename
+yes,3655,example_yes.wav
+no,1220,example_no.wav
+up,3230,example_up.wav
+down,0,example_down.wav
+left,808,example_left.wav
+right,2423,example_right.wav
+on,2027,example_on.wav
+off,1625,example_off.wav
+stop,2819,example_stop.wav
+go,406,example_go.wav

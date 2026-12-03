@@ -1,0 +1,9 @@
+{
+    "model": "CNN_Augmented",
+    "checkpoint": "CNN_Augmented_best.pt",
+    "best_epoch": 40,
+    "parameter_count": 504522,
+    "checkpoint_size_mib": 1.938755989074707,
+    "restored_validation_accuracy": 0.9694842019983797,
+    "prediction_consistency": "PASS"
+}

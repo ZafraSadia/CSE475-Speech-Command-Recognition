@@ -1,0 +1,14 @@
+{
+    "model": "Random_Forest",
+    "train_accuracy": 1.0,
+    "validation_accuracy": 0.6527140156629759,
+    "balanced_accuracy": 0.6528662982508544,
+    "macro_precision": 0.655727946632666,
+    "macro_recall": 0.6528662982508544,
+    "macro_f1": 0.6519782079661564,
+    "weighted_f1": 0.6521388070304984,
+    "generalization_gap": 0.34728598433702407,
+    "training_seconds": 178.29893247600012,
+    "validation_inference_seconds": 0.7261119940003482,
+    "inference_ms_per_sample": 0.1960874950041448
+}

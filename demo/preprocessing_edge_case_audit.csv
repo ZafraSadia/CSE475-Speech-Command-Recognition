@@ -1,0 +1,8 @@
+test,original_sr,processed_sr,output_length,status
+Original 16 kHz,16000.0,16000.0,16000.0,PASS
+Short recording,16000.0,16000.0,16000.0,PASS
+Long recording,16000.0,16000.0,16000.0,PASS
+Stereo recording,16000.0,16000.0,16000.0,PASS
+44.1 kHz recording,44100.0,16000.0,16000.0,PASS
+48 kHz recording,48000.0,16000.0,16000.0,PASS
+Digital silence rejection,,,,PASS

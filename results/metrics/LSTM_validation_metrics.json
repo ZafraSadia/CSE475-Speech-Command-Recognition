@@ -1,0 +1,17 @@
+{
+    "model": "LSTM",
+    "train_accuracy": 1.0,
+    "validation_accuracy": 0.9546313799621928,
+    "balanced_accuracy": 0.954327299415545,
+    "macro_precision": 0.9542210825701236,
+    "macro_recall": 0.954327299415545,
+    "macro_f1": 0.9542381447228994,
+    "weighted_f1": 0.954602079701288,
+    "generalization_gap": 0.04536862003780717,
+    "training_seconds": 312.31217195500017,
+    "validation_inference_seconds": 0.3617633060002845,
+    "inference_ms_per_sample": 0.09769465460445166,
+    "best_epoch": 36,
+    "epochs_completed": 40,
+    "device": "cuda"
+}

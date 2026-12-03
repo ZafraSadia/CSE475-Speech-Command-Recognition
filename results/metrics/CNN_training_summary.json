@@ -1,0 +1,8 @@
+{
+    "model": "CNN",
+    "epochs_completed": 30,
+    "best_epoch": 22,
+    "best_validation_macro_f1": 0.9677885793061097,
+    "training_seconds": 309.9038014780001,
+    "early_stopping_triggered": true
+}
