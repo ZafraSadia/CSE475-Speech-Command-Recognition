@@ -1,0 +1,42 @@
+{
+    "recorded_at_utc": "2026-12-03T22:49:04.343265+00:00",
+    "verification_method": "Manual browser testing and user confirmation",
+    "browser": "Brave",
+    "operating_system": "Windows",
+    "hosting_environment": "Google Colab",
+    "gradio_version": "6.32.0",
+    "application_tabs_verified": [
+        "Speech Recognition",
+        "CNN Comparison",
+        "Research Results",
+        "About the Project"
+    ],
+    "microphone_access": true,
+    "microphone_recording": true,
+    "live_commands_tested": [
+        "LEFT",
+        "RIGHT"
+    ],
+    "unique_live_recordings_tested": 2,
+    "model_predictions_tested": 3,
+    "correct_live_predictions": 3,
+    "speech_recognition": true,
+    "cnn_comparison": true,
+    "research_tab_rendering": true,
+    "about_tab_rendering": true,
+    "dark_mode_rendering": true,
+    "previous_microphone_issue_resolved": true,
+    "source_code_changes_required": false,
+    "evidence": [
+        "Four user-provided browser screenshots",
+        "User confirmation of direct microphone recording"
+    ],
+    "limitations": [
+        "Only two live commands tested",
+        "Confidence values are rounded UI values",
+        "Not a formal live speech accuracy evaluation",
+        "Exact original microphone failure cause not established",
+        "Screenshot URL differs from latest launch URL"
+    ],
+    "status": "PASS"
+}

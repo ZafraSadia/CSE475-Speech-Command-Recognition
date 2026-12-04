@@ -1,0 +1,11 @@
+{
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "total_tests": 39,
+  "passed": 39,
+  "execution_seconds": 49.3948,
+  "device": "cpu",
+  "independent_python_process": true,
+  "status": "PASS"
+}

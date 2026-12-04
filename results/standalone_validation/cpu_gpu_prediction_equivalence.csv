@@ -1,0 +1,8 @@
+model,samples,matching_predictions,mismatched_predictions,agreement_percent,max_probability_difference,mean_probability_difference,probability_agreement,execution_comparison,status
+Dummy,128,128,0,100.0,,,,CPU vs CPU,PASS
+Logistic_Regression,128,128,0,100.0,,,,CPU vs CPU,PASS
+SVM_RBF,128,128,0,100.0,,,,CPU vs CPU,PASS
+Random_Forest,128,128,0,100.0,,,,CPU vs CPU,PASS
+CNN,128,128,0,100.0,1.6689300537109375e-06,4.941849596207248e-09,True,CPU vs CUDA,PASS
+LSTM,128,128,0,100.0,1.3113021850585938e-05,4.720028101701246e-08,True,CPU vs CUDA,PASS
+CNN_Augmented,128,128,0,100.0,1.7881393432617188e-07,1.0040415165946115e-09,True,CPU vs CUDA,PASS

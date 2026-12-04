@@ -1,0 +1,4 @@
+feature,samples,shape,max_difference,mean_difference,exact_match,status
+stat,32,"(32, 280)",0.0,0.0,True,PASS
+mfcc,32,"(32, 40, 101)",0.0,0.0,True,PASS
+logmel,32,"(32, 64, 101)",0.0,0.0,True,PASS

@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /content/speech_app_validation_3hhc5c2a/bin/python
+cachedir: .pytest_cache
+rootdir: /content/CSE475-Speech-Command-Recognition
+collecting ... collected 39 items
+
+tests/test_application.py::test_recognition_callback PASSED              [  2%]
+tests/test_application.py::test_comparison_callback PASSED               [  5%]
+tests/test_application.py::test_clear_callback PASSED                    [  7%]
+tests/test_application.py::test_research_assets PASSED                   [ 10%]
+tests/test_application.py::test_application_components PASSED            [ 12%]
+tests/test_inference.py::test_frozen_demo_predictions[Augmented CNN] PASSED [ 15%]
+tests/test_inference.py::test_frozen_demo_predictions[Original CNN] PASSED [ 17%]
+tests/test_inference.py::test_frozen_demo_predictions[Bidirectional LSTM] PASSED [ 20%]
+tests/test_inference.py::test_frozen_demo_predictions[Support Vector Machine] PASSED [ 23%]
+tests/test_inference.py::test_frozen_demo_predictions[Random Forest] PASSED [ 25%]
+tests/test_inference.py::test_frozen_demo_predictions[Logistic Regression] PASSED [ 28%]
+tests/test_inference.py::test_frozen_demo_predictions[Dummy Classifier] PASSED [ 30%]
+tests/test_inference.py::test_unknown_model PASSED                       [ 33%]
+tests/test_inference.py::test_missing_feature PASSED                     [ 35%]
+tests/test_inference.py::test_invalid_shape PASSED                       [ 38%]
+tests/test_inference.py::test_non_finite_features PASSED                 [ 41%]
+tests/test_integrity.py::test_model_files PASSED                         [ 43%]
+tests/test_integrity.py::test_frozen_prediction_audit PASSED             [ 46%]
+tests/test_integrity.py::test_model_checksums PASSED                     [ 48%]
+tests/test_models.py::test_parameter_counts[CNN-504522] PASSED           [ 51%]
+tests/test_models.py::test_parameter_counts[LSTM-636554] PASSED          [ 53%]
+tests/test_models.py::test_parameter_counts[CNN_Augmented-504522] PASSED [ 56%]
+tests/test_models.py::test_all_models_loaded PASSED                      [ 58%]
+tests/test_models.py::test_command_order PASSED                          [ 61%]
+tests/test_models.py::test_forward_pass[CNN-shape0] PASSED               [ 64%]
+tests/test_models.py::test_forward_pass[LSTM-shape1] PASSED              [ 66%]
+tests/test_models.py::test_forward_pass[CNN_Augmented-shape2] PASSED     [ 69%]
+tests/test_models.py::test_normalization PASSED                          [ 71%]
+tests/test_preprocessing.py::test_valid_audio[1.0-16000] PASSED          [ 74%]
+tests/test_preprocessing.py::test_valid_audio[0.5-16000] PASSED          [ 76%]
+tests/test_preprocessing.py::test_valid_audio[3.0-16000] PASSED          [ 79%]
+tests/test_preprocessing.py::test_valid_audio[1.0-8000] PASSED           [ 82%]
+tests/test_preprocessing.py::test_valid_audio[1.0-44100] PASSED          [ 84%]
+tests/test_preprocessing.py::test_stereo_audio PASSED                    [ 87%]
+tests/test_preprocessing.py::test_invalid_audio[1.0-True] PASSED         [ 89%]
+tests/test_preprocessing.py::test_invalid_audio[0.05-False] PASSED       [ 92%]
+tests/test_preprocessing.py::test_invalid_audio[16.0-False] PASSED       [ 94%]
+tests/test_preprocessing.py::test_missing_audio PASSED                   [ 97%]
+tests/test_preprocessing.py::test_feature_shapes PASSED                  [100%]
+
+- generated xml file: /content/CSE475-Speech-Command-Recognition/results/standalone_validation/final_prepublication_test_results.xml -
+============================= 39 passed in 17.75s ==============================

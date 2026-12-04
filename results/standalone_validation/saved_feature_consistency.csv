@@ -1,0 +1,4 @@
+feature,samples,max_difference,mean_difference,numerical_agreement,status
+stat,32,0.0001220703125,1.2790525261152652e-06,True,PASS
+mfcc,32,0.00018310546875,3.953294253733475e-06,True,PASS
+logmel,32,1.52587890625e-05,1.6536888551854645e-06,True,PASS

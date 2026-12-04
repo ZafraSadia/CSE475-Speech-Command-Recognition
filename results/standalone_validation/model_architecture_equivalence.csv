@@ -1,0 +1,4 @@
+model,samples,matching_predictions,max_logit_difference,agreement_percent,status
+CNN,32,32,0.0,100.0,PASS
+LSTM,32,32,0.0,100.0,PASS
+CNN_Augmented,32,32,0.0,100.0,PASS

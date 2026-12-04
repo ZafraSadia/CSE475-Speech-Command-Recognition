@@ -1,0 +1,24 @@
+{
+    "module": "demo/models.py",
+    "source": "Original experimental notebook",
+    "architectures": [
+        "SpeechCNN",
+        "SpeechLSTM"
+    ],
+    "deep_models": 3,
+    "checkpoint_format": "model_state_dict",
+    "strict_checkpoint_loading": true,
+    "command_mapping_verified": true,
+    "parameter_counts": {
+        "CNN": 504522,
+        "LSTM": 636554,
+        "CNN_Augmented": 504522
+    },
+    "forward_pass_verification": true,
+    "equivalence_samples_per_model": 32,
+    "total_equivalence_predictions": 96,
+    "matching_predictions": 96,
+    "maximum_logit_difference": 0.0,
+    "model_module_sha256": "be4ef18afa7fc1966145c09b3ffb49177adb719cedf18e2fa2de656951c27ae1",
+    "status": "PASS"
+}

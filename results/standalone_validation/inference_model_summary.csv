@@ -1,0 +1,8 @@
+model,internal_name,loaded,probability_available,device
+Augmented CNN,CNN_Augmented,True,True,cuda
+Original CNN,CNN,True,True,cuda
+Bidirectional LSTM,LSTM,True,True,cuda
+Support Vector Machine,SVM_RBF,True,False,cpu
+Random Forest,Random_Forest,True,True,cpu
+Logistic Regression,Logistic_Regression,True,True,cpu
+Dummy Classifier,Dummy,True,True,cpu

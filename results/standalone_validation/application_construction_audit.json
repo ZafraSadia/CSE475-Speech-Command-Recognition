@@ -1,0 +1,38 @@
+{
+    "gradio_version": "6.32.0",
+    "standalone_modules": [
+        "demo/visualization.py",
+        "demo/callbacks.py",
+        "demo/research.py",
+        "demo/app.py",
+        "run_demo.py"
+    ],
+    "loaded_models": 7,
+    "recognition_callback_checks": 7,
+    "recognition_callback_passed": 7,
+    "cnn_comparison_checks": 20,
+    "cnn_comparison_passed": 20,
+    "application_tabs": [
+        "Speech Recognition",
+        "CNN Comparison",
+        "Research Results",
+        "About the Project"
+    ],
+    "total_gradio_components": 51,
+    "microphone_components": 2,
+    "audio_examples": 10,
+    "research_tables": 6,
+    "research_figures": 6,
+    "independent_cpu_application_check": true,
+    "live_browser_verification": "pending",
+    "physical_microphone_verification": "pending",
+    "fresh_environment_installation": "pending",
+    "module_hashes": {
+        "demo/visualization.py": "a0da98d4583d7521f203102ffd36b457f814d3843f86712bddf26280d6d6a09e",
+        "demo/callbacks.py": "53d77d03764db41dc3cfec294de4bdc19626fa627adbedc8288d94292e1a1add",
+        "demo/research.py": "da9026da19d2fc80c4a29390530cd968a843952a97b2d5232524aa69a3bfec0b",
+        "demo/app.py": "45180ce3a5fde0c37b1c608a6f813bc231493ce8dabf4621f2512cfb1c4ac7c0",
+        "run_demo.py": "7c0aa5e1f585f3fe86fd1264a1a019f9b3c252630ad22a619a7cf1af467d7893"
+    },
+    "status": "PASS"
+}

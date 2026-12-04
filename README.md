@@ -278,3 +278,22 @@ Standalone application packaging: Pending
 ### Statistical Confidence Intervals
 
 ![Statistical Confidence Intervals](figures/28_paired_bootstrap_confidence_intervals.png)
+
+<!-- STANDALONE_FINAL_STATUS -->
+## Standalone application — verified status
+
+The standalone implementation is complete. Earlier pending-status statements in this README are historical and superseded by this section.
+
+From a trusted clone with Git LFS model files downloaded, use a Python 3.13 environment:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest tests -v
+python run_demo.py --device cpu
+```
+
+For CPU-only Linux installation, install `torch==2.14.1` from the official PyTorch CPU wheel index before installing the requirements. `python run_demo.py --check` verifies construction without launching. `--share` creates a temporary authenticated Gradio link; default launch is local. No training data or retraining is required for inference.
+
+Verified results: 39 automated tests passed in the recovered Colab environment and in an isolated Linux CPU environment. All seven trained model hashes match the originals. The standalone engine matched all 28,518 frozen original-test predictions. CPU/CUDA agreement was 384/384 deep-model comparisons; the four classical models contributed 512 CPU/CPU comparisons. All 70 audio pipeline comparisons matched. Live microphone recordings LEFT and RIGHT yielded three correct model predictions in the manual demonstration.
+
+These checks do not establish live-speech population accuracy or Windows installation compatibility. Confidence scores are uncalibrated; the application recognizes ten predefined commands and has no explicit unknown-word class. See `results/standalone_validation/` for evidence. The model artifacts are trusted project files; never load arbitrary untrusted joblib checkpoints.

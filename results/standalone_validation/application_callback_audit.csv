@@ -1,0 +1,8 @@
+model,prediction,probabilities,visualization,processed_audio,metadata,status
+Augmented CNN,YES,Valid,PASS,PASS,PASS,PASS
+Original CNN,YES,Valid,PASS,PASS,PASS,PASS
+Bidirectional LSTM,YES,Valid,PASS,PASS,PASS,PASS
+Support Vector Machine,YES,Unavailable - correct,PASS,PASS,PASS,PASS
+Random Forest,YES,Valid,PASS,PASS,PASS,PASS
+Logistic Regression,YES,Valid,PASS,PASS,PASS,PASS
+Dummy Classifier,YES,Valid,PASS,PASS,PASS,PASS

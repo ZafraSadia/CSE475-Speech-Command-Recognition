@@ -1,0 +1,11 @@
+test,status,detail
+missing_feature,PASS,Missing feature: logmel
+incorrect_stat_shape,PASS,"Invalid stat shape: (1, 279)"
+incorrect_mfcc_shape,PASS,"Invalid mfcc shape: (1, 39, 101)"
+incorrect_logmel_shape,PASS,"Invalid logmel shape: (1, 63, 101)"
+empty_batch,PASS,Empty feature batch.
+mismatched_batch_sizes,PASS,Inconsistent feature batch sizes.
+non_finite_values,PASS,Non-finite values in stat.
+unsupported_model,PASS,Unsupported model: Unknown_Model
+missing_audio,PASS,Please record or upload an audio file.
+multiple_recordings_single_prediction,PASS,Single-recording prediction expected.

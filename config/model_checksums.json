@@ -1,0 +1,37 @@
+{
+    "models/baseline/dummy_classifier.joblib": {
+        "model": "Dummy",
+        "sha256": "4dffabb87838eba22c0f60ebdbdeeec1cc1a4499d5338cc4da0c200d8da20796",
+        "size_bytes": 711
+    },
+    "models/baseline/logistic_regression.joblib": {
+        "model": "Logistic_Regression",
+        "sha256": "4270165ab1734191ab03fb87ade33fc0373e465747161fa17bfc53e4cfc3ba9d",
+        "size_bytes": 30601
+    },
+    "models/baseline/svm_rbf.joblib": {
+        "model": "SVM_RBF",
+        "sha256": "b847ae2f6eb6b91104b4116cae564cc0282dfdb9f367b7a6b114b7b77d698761",
+        "size_bytes": 59342269
+    },
+    "models/baseline/random_forest.joblib": {
+        "model": "Random_Forest",
+        "sha256": "c9f666b96595db493f85db68d40bd6a57e1ec7a9ba0050d0d70c56682a3f6e9f",
+        "size_bytes": 61734504
+    },
+    "models/deep_learning/CNN_best.pt": {
+        "model": "CNN",
+        "sha256": "af1569525266d8675460d761c89dcd5d25380b57fc8e314dae077fedf9c57e2f",
+        "size_bytes": 2032553
+    },
+    "models/deep_learning/LSTM_best.pt": {
+        "model": "LSTM",
+        "sha256": "b2fc3992f2bb2bf989e6de5765b67467aadca22fad444cb871be1483cbe1c2f5",
+        "size_bytes": 2551339
+    },
+    "models/deep_learning/CNN_Augmented_best.pt": {
+        "model": "CNN_Augmented",
+        "sha256": "69727106a34a99eeb1a26d76ea748d6602729a370f75448e869f75640ebdcf99",
+        "size_bytes": 2032933
+    }
+}

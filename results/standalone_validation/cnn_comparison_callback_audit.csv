@@ -1,0 +1,21 @@
+file,model,expected_command,predicted_command,confidence_percent,inference_ms,correct,status
+example_down.wav,Original CNN,DOWN,DOWN,100.0,17.36,True,PASS
+example_down.wav,Augmented CNN,DOWN,DOWN,100.0,6.24,True,PASS
+example_go.wav,Original CNN,GO,GO,100.0,9.94,True,PASS
+example_go.wav,Augmented CNN,GO,GO,100.0,13.37,True,PASS
+example_left.wav,Original CNN,LEFT,LEFT,100.0,12.38,True,PASS
+example_left.wav,Augmented CNN,LEFT,LEFT,100.0,9.11,True,PASS
+example_no.wav,Original CNN,NO,NO,100.0,12.33,True,PASS
+example_no.wav,Augmented CNN,NO,NO,100.0,12.02,True,PASS
+example_off.wav,Original CNN,OFF,OFF,100.0,21.89,True,PASS
+example_off.wav,Augmented CNN,OFF,OFF,100.0,20.58,True,PASS
+example_on.wav,Original CNN,ON,ON,100.0,11.19,True,PASS
+example_on.wav,Augmented CNN,ON,ON,100.0,8.68,True,PASS
+example_right.wav,Original CNN,RIGHT,RIGHT,100.0,16.39,True,PASS
+example_right.wav,Augmented CNN,RIGHT,RIGHT,100.0,19.02,True,PASS
+example_stop.wav,Original CNN,STOP,STOP,100.0,15.82,True,PASS
+example_stop.wav,Augmented CNN,STOP,STOP,100.0,12.06,True,PASS
+example_up.wav,Original CNN,UP,UP,100.0,23.74,True,PASS
+example_up.wav,Augmented CNN,UP,UP,100.0,8.48,True,PASS
+example_yes.wav,Original CNN,YES,YES,100.0,13.46,True,PASS
+example_yes.wav,Augmented CNN,YES,YES,100.0,12.57,True,PASS

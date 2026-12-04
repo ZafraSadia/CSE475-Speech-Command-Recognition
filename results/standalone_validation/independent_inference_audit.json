@@ -1,0 +1,15 @@
+{
+    "cpu_model_loading": true,
+    "gpu_model_loading": true,
+    "total_prediction_comparisons": 896,
+    "matching_predictions": 896,
+    "actual_cpu_cuda_comparisons": 384,
+    "actual_cpu_cuda_matches": 384,
+    "maximum_deep_probability_difference": 1.3113021850585938e-05,
+    "probability_rtol": 0.0001,
+    "probability_atol": 1e-05,
+    "cpu_audio_comparisons": 70,
+    "cpu_audio_matching_predictions": 70,
+    "cpu_audio_pipeline_verified": true,
+    "status": "PASS"
+}

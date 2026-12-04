@@ -1,0 +1,33 @@
+{
+    "module": "demo/preprocessing.py",
+    "source": "Final verified experimental notebook",
+    "source_function_indices": {
+        "preprocess_demo_audio": 138,
+        "extract_logmel_batch": 92,
+        "extract_mfcc_batch": 111,
+        "extract_statistical_mfcc": 111,
+        "extract_all_features": 111
+    },
+    "sample_rate": 16000,
+    "target_samples": 16000,
+    "statistical_mfcc_features": 280,
+    "sequential_mfcc_shape": [
+        40,
+        101
+    ],
+    "logmel_shape": [
+        64,
+        101
+    ],
+    "test_recordings_compared": 32,
+    "feature_representations_compared": 96,
+    "original_feature_equivalence": true,
+    "saved_feature_consistency": true,
+    "maximum_original_feature_difference": 0.0,
+    "maximum_saved_feature_difference": 0.00018310546875,
+    "demo_audio_examples_verified": 10,
+    "edge_cases_verified": 10,
+    "edge_cases_passed": 10,
+    "module_sha256": "6b5994c0d7672802ed9e57a9f6128c14bf3add7ecea4404c5ab1ab3789114cf5",
+    "status": "PASS"
+}

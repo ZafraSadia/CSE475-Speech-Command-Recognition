@@ -1,0 +1,4 @@
+test,input_source,spoken_command,model,predicted_command,confidence_display_percent,inference_ms,pipeline_ms,status
+Speech Recognition,Live microphone,LEFT,CNN_Augmented,LEFT,100.0,4.39,11.51,PASS
+CNN Comparison,Live microphone,RIGHT,CNN,RIGHT,100.0,2.69,,PASS
+CNN Comparison,Live microphone,RIGHT,CNN_Augmented,RIGHT,100.0,1.96,,PASS

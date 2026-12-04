@@ -1,0 +1,11 @@
+test,expected,actual,detail,status
+one_second,Accept,Accept,Original duration,PASS
+half_second,Accept,Accept,Zero-right-padding,PASS
+three_seconds,Accept,Accept,Highest-energy one-second window,PASS
+resample_8000,Accept,Accept,Original duration,PASS
+resample_44100,Accept,Accept,Original duration,PASS
+stereo,Accept,Accept,Original duration,PASS
+silence,Reject,Reject,No usable audio signal detected.,PASS
+very_short,Reject,Reject,Audio is too short. Please record a complete command.,PASS
+too_long,Reject,Reject,Please provide a recording under 15 seconds.,PASS
+missing_audio,Reject,Reject,Please record or upload an audio file.,PASS

@@ -1,0 +1,8 @@
+model,samples,matching_predictions,agreement_percent,max_probability_difference,probability_status,status
+Dummy,128,128,100.0,,Not applicable,PASS
+Logistic_Regression,128,128,100.0,,Not applicable,PASS
+SVM_RBF,128,128,100.0,,Not applicable,PASS
+Random_Forest,128,128,100.0,,Not applicable,PASS
+CNN,128,128,100.0,0.0,PASS,PASS
+LSTM,128,128,100.0,0.0,PASS,PASS
+CNN_Augmented,128,128,100.0,0.0,PASS,PASS
